@@ -8,17 +8,10 @@ In the context of the data science workflow, SQL is most commonly used when obta
 
 This lab involves analyzing the Iowa Liquor Sales database.
 
-If you want to make and use a clean conda environment named _sql_ run the following lines in your terminal:
+You may need to import a couple things into your environment to execute the imports.  If you get import errors run the following lines in your terminal after activating your environment:
 
 ```
-conda deactivate
-conda create -n sql pandas jupyterlab sqlalchemy psycopg2
-conda activate sql
-jupyter lab
+pip install SQLAlchemy
+pip install psycopg2-binary
 
 ```
-
-
-Alternative install for psycopg2 if the above install doesn't work for you:
-
-`%pip install -U psycopg2-binary`
