@@ -12,6 +12,6 @@ You may need to import a couple things into your environment to execute the impo
 
 ```
 pip install SQLAlchemy
-pip install psycopg2-binary
+python -m pip install psycopg2-binary
 
 ```
